@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Insider Web Automation Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Insider E2E Tests(failed)">
+    <classes>
+      <class name="tests.InsiderE2ETest">
+        <methods>
+          <include name="test04_VerifyJobDetails"/>
+          <include name="test03_VerifyQAJobsFiltering"/>
+          <include name="test05_VerifyViewRoleRedirectsToLeverForm"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="test02_VerifyCareersPageAndSections"/>
+        </methods>
+      </class> <!-- tests.InsiderE2ETest -->
+    </classes>
+  </test> <!-- Insider E2E Tests(failed) -->
+</suite> <!-- Failed suite [Insider Web Automation Test Suite] -->

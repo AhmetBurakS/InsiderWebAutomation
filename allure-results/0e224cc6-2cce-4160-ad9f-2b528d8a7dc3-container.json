@@ -1,0 +1,1 @@
+{"uuid":"0e224cc6-2cce-4160-ad9f-2b528d8a7dc3","name":"tests.InsiderE2ETest.setUp","children":["1cfff67b-2cb4-4714-8d59-ae07067dce38"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1759285455170,"stop":1759285458589}],"afters":[],"start":1759285455170,"stop":1759285458589}

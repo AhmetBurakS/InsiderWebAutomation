@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Insider Web Automation Test Suite" verbose="1">
+    <test name="Insider E2E Tests" preserve-order="true">
+        <classes>
+            <class name="tests.InsiderE2ETest">
+                <methods>
+                    <include name="test01_VerifyInsiderHomePageOpened"/>
+                    <include name="test02_VerifyCareersPageAndSections"/>
+                    <include name="test03_VerifyQAJobsFiltering"/>
+                    <include name="test04_VerifyJobDetails"/>
+                    <include name="test05_VerifyViewRoleRedirectsToLeverForm"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
+
+
